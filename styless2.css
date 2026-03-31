@@ -1,0 +1,430 @@
+:root{
+
+    --ng: rgb(16, 16, 16);
+    --vro: rgb(62, 67, 46);
+    --vrm: rgb(114, 244, 22);
+    --vrl: rgba(167, 170, 160, 0.362);
+    --wht: rgb(246, 249, 232);
+
+    --gap: 2rem;
+    --padding: 2rem;
+    --baseline: 6rem;
+
+
+    --main:3rem;
+    --pi: 2.2rem;
+    --sub:2rem;
+    --p:1.5rem;
+
+
+    --mainc:1.6rem;
+    --pic: 1rem;
+    --subc:1.5rem;
+   
+    --pc:1rem;
+
+
+}
+
+
+*{  
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+html{
+   scroll-behavior: smooth; 
+
+}
+body{
+    font-family: "Oxanium", Helvetica, sans-serif;
+   
+    color: var(--wht);
+    background-color: var(--ng);
+
+}
+
+/*Algunos de los htmls estan vinculados con esta hoja de css de manera temporal*/
+
+/*Header, encabezado*/
+
+.titulo{
+  position: relative; 
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  border: 2px solid var(--vrm);
+  border-radius: 2rem;
+  top: 3rem;
+  
+ 
+  
+}
+
+.titulo img {
+  display: flex;
+  width: 100%; 
+  height: auto;
+  opacity: 40%;
+ 
+  border-radius: 2rem;
+  
+  }
+
+.texto {
+  position: absolute;
+  top: 50%; 
+  left: 50%; 
+  transform: translate(-50%, -50%); 
+   width: 100%;
+  
+  justify-content: center;
+  text-align: center;
+  color: white; 
+  font-size: 24px;
+  gap: 1rem;
+ 
+  padding: 1rem;
+  
+ }
+
+ .texto h1{
+    font-family: "Press Start 2P", Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: var(--main);
+    padding: var(--padding);
+    
+ }
+
+ .texto h2{
+    padding: var(--padding);
+    font-size: var(--sub);
+    font-weight: bold;
+ }
+
+ .texto p{
+  
+    font-weight: lighter;
+    font-size: var(--pi);
+  
+   
+ }
+
+
+ /*Menú*/
+
+ .menu{
+
+    position: fixed;
+   top: 0;
+   left: 0;
+  width: 100%;
+  color: white;
+  background-color: black;
+   z-index: 1000;
+
+
+ }
+
+ .lista{ 
+
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    list-style: none;
+
+}
+
+.lista a {
+
+   text-decoration: none;
+   color: white;
+
+}
+
+/*Contenido*/
+
+
+
+.contenido{
+
+   font-size: var(--p);
+   justify-content: center;
+   padding: 10rem;
+   scroll-snap-align: start;
+
+   
+   
+
+}
+
+.contenido h3{
+
+  
+   top: 3rem;
+   background: var(--vrl);
+   font-size: var(--main);
+   padding: 2rem;
+   border: 2px solid var(--vrm);
+   border-radius: 2rem;
+
+   text-align: center;
+  
+}
+
+.contenido p{
+   padding: 0.5rem;
+   text-align: justify;
+}
+.contenido article{
+   padding: 2rem;
+}
+
+.aldeanos{
+   padding: 1rem;
+   display: grid;
+   grid-template-columns: repeat(2,1fr);
+   gap: 2rem;
+   
+}
+
+.aldeanos .tarjeta{
+   padding: 2rem;
+   background-color: var(--vrl);
+   border: 2px solid var(--vrm);
+   border-radius: 2rem;
+   text-align: justify;
+
+   display: flex;
+   flex-direction: column;
+   
+  
+}
+
+.tarjeta img{
+   padding: 1rem;
+}
+
+
+h4{
+   font-size: var(--sub);
+   padding: 2rem;
+}
+
+.contenido img{
+   padding: 1rem;
+  
+
+}
+
+
+
+
+.comment-form {
+    margin-top: 30px;
+}
+
+.comment-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    resize: vertical;
+}
+
+.comment-form button {
+    margin-top: 10px;
+    padding: 10px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.comment-form button:hover {
+    background-color: #0056b3;
+}
+
+@media (max-width:600px){
+
+   .titulo{
+  position: relative; 
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  
+  border: 2px solid var(--vrm);
+  border-radius: 2rem;
+  
+ 
+  
+}
+
+.titulo img {
+  display: flex;
+  width: 100%; 
+  height: auto;
+  opacity: 40%;
+ 
+  border-radius: 2rem;
+  
+  }
+
+.texto {
+  position: absolute;
+  top: 50%; 
+  left: 50%; 
+  transform: translate(-50%, -50%); 
+    width: 100%;
+  
+  justify-content: center;
+  text-align: center;
+  color: white; 
+  gap: 1rem;
+ 
+  padding: 1rem;
+  
+ }
+
+ .texto h1{
+    font-family: "Press Start 2P", Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: var(--mainc);
+    padding: 1.5rem;
+    
+ }
+
+ .texto h2{
+    padding: 0.5rem;
+    font-size: var(--subc);
+    font-weight: bold;
+ }
+
+ .texto p{
+  
+    font-weight: lighter;
+    font-size: var(--pic);
+  
+   
+ }
+
+.menu{
+
+    position: fixed;
+   top: 0;
+   left: 0;
+  width: 100%;
+  color: white;
+  background-color: black;
+   z-index: 1000;
+
+
+ }
+
+ .lista{ 
+
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 20px;
+    list-style: none;
+
+}
+
+.lista a {
+
+   text-decoration: none;
+   color: white;
+   transition: opacity 0.3s ease;
+
+}
+
+.lista a:hover{
+   opacity: 0.6;
+}
+
+.aldeanos{
+   padding: 1rem;
+   display: grid;
+   grid-template-columns: repeat(1,1fr);
+   gap: 2rem;
+   justify-content: center;
+   
+}
+
+.contenido{
+
+   font-size: var(--pc);
+   justify-content: center;
+   text-align: center;
+   align-items: center;
+   padding: 4rem;
+
+   scroll-snap-align: start;
+
+
+   
+   
+
+}
+
+.contenido h3{
+
+  
+   top: 2rem;
+   background: var(--vrl);
+   font-size: var(--mainc);
+   padding: 2rem;
+   border: 2px solid var(--vrm);
+   border-radius: 2rem;
+
+   text-align: center;
+  
+}
+
+.contenido p{
+   padding: 0.5rem;
+   text-align: justify;
+}
+.contenido article{
+   padding: 2rem;
+}
+
+
+.aldeanos .tarjeta{
+   padding: 2rem;
+   background-color: var(--vrl);
+   width: 450px;
+   max-width: 450px;
+   border: 2px solid var(--vrm);
+   border-radius: 2rem;
+   justify-content: center;
+   text-align: justify;
+
+   display: flex;
+   flex-direction: column;
+   
+  
+}
+
+.tarjeta img{
+   padding: 1rem;
+}
+
+
+h4{
+   font-size: var(--subc);
+   padding: 1rem;
+   text-align: left;
+}
+
+.contenido img{
+   padding: 1rem;
+   justify-content: center;
+   align-items: center;
+   max-width: 450px;
+  
+
+}
+}
